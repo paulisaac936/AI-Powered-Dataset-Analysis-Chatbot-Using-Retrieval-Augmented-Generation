@@ -1,0 +1,7 @@
+pandas
+streamlit
+groq
+openpyxl
+faiss-cpu
+sentence-transformers
+numpy
